@@ -1,0 +1,7 @@
+html, body {
+    width: 320px;
+    height: 240px;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
