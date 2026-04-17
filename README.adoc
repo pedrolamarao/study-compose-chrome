@@ -1,5 +1,5 @@
 = study-compose-chrome
-:author: Pedro Lamarão <pedro.lamarao@purpura.dev.br>
+:author: Pedro Lamarão <pedro.unglue658@passinbox.com>
 :icons: font
 
 Estudo sobre integração de apps Compose Multiplatform em extensões do Chrome.
