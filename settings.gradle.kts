@@ -27,7 +27,7 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "study-compose-chrome"
+rootProject.name = "study"
 
 include(":chrome")
 include(":compose")
