@@ -2,4 +2,4 @@
 :author: Pedro Lamarão <pedro.lamarao@purpura.dev.br>
 :icons: font
 
-Estudo sobre integração entre Compose Multiplatform em extensões do Chrome.
+Estudo sobre integração de apps Compose Multiplatform em extensões do Chrome.
